@@ -2,14 +2,14 @@
 
 ***
 
-##### Our Instance: 
+##### Our Instance
 - Blockchain Explorer EL : [Tokio Dencun](https://tokioscan-v2.engram.tech)
 - Blockchain Explorer CL : [Beaconscan By ETHDevOps](https://beaconscan-v2.engram.tech)
 - Node Monitor : [Node Watch By ETH-Clients](https://nodewatch.engram.tech)
 - Staking Launchpad : [Coming Soon](https://staking-launchpad.engram.tech)
 - Wagyu Wallet : [Wagyu Wallet By Stake Home](https://wagyuwallet.engram.tech)
 
-##### Metadata:
+##### Metadata
 - ChainID            : 131
 - Deposit Network ID : 131
 - Token Name         : GRAMt
