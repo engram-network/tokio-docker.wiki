@@ -15,14 +15,18 @@
 - Token Name         : GRAMt
 - Deposit Contract   : 0x4242424242424242424242424242424242424242
 
-##### RPC List
+##### RPC Endpoint
 - Gateway [Full Node] : https://tokioswift.engram.tech
 - Gateway [Archive Node] : https://tokio-archive.engram.tech
 
-##### Other RPC
+##### Other RPC Endpoint
 - [Lyzo Stake](https://www.lyzo.one) [Full Node] : https://rpc-tokio.lyzo.one
 - [Swiss Staking](https://swiss-node.engineer) [Archive Node] : https://rpc-testnet.swiss-node.engineer
 - [Stryatum Validators](https://stryatum.com) [Archive Node] : https://tokio-rpc.stryatum.com
 - [Engram Labs](https://engramlabs.org) [Archive Node] : https://rpcnet.engramlabs.org 
+
+##### Consensus Endpoint API
+- API Endpoint : https://beaconapi.engram.tech
+
 
 ## Setup Node
