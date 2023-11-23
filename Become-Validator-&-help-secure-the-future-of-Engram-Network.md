@@ -1,4 +1,10 @@
-**Welcome to the Engram Tokio Dencun Wikipage**
+<div align="center">
+
+## Welcome to the Engram Tokio Wikipage
+
+![wiki_image](https://pub-7c5caa0541dc417e82b8681305c4b932.r2.dev/wiki_page.svg)
+
+</div>
 
 ***
 
@@ -47,7 +53,7 @@ Deneb epoch: 20000
 
 
 ## Setup Node
-```
+```bash
 $ git clone https://github.com/engram-network/tokio-docker.git 
 $ cd tokio-docker
 $ git checkout dencun
@@ -55,6 +61,11 @@ $ chmod +x ./scripts/*.sh
 $ ./scripts/install-docker.sh
 $ ./scripts/install-asdf.sh
 $ mkdir -p execution consensus
+```
+
+```bash
+You can skip if you already have Docker & Other Tools
+Note to developers before the hardfork to delete the consensus & execution folder to avoid crossing the old network to the new network.
 ```
 
 ## Setup Deposit Data
