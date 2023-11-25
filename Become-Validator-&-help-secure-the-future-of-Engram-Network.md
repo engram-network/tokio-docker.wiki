@@ -14,7 +14,7 @@
 - Node Monitor : [Node Watch Clients](https://nodewatch.engram.tech)
 - Consensus Private Monitor : [Kiren GUI](https://kiren.vercel.app/)
 - Faucet PoW : [Mining Faucet](https://faucet-pow.engram.tech)
-- Faucet Validator : [Dencun Faucet](https://faucet-v2.engram.tech)
+- Faucet Validator : [Dencun Faucet](https://faucet-tokio.engram.tech)
 - Staking Launchpad : Under Developments See Here [Staking DAPPs](https://github.com/engram-network/validator-launchpad)
 - Wagyu GUI : [[Coming Soon]](https://wagyuwallet.engram.tech)
 - Bridge DAPPs : Under Developments See Here [Interchain Bridge](https://github.com/engram-network/hyperlane-bridge)
